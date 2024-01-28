@@ -1,1 +1,3 @@
-Welcome to the MakiMade wiki!
+# MakiMade Reference
+
+[[Installing Geosoft to support the Python API]]
